@@ -1,0 +1,21 @@
+name: Check links
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    uses: DevOpsDerek/workflows/.github/workflows/markdown-link-check.yml@5e29125964c71003ceccef9c500bec4ec52b8be1
+    with:
+      external-links: check
+      exclude-links: https://www.linkedin.com/
+    permissions:
+      contents: read
