@@ -1,6 +1,6 @@
 # Derek Campbell
 
-**Principal DevOps Engineer, Glasgow.** I build Azure platforms that let product teams ship safely without waiting on a platform team: Terraform foundations, Kubernetes, GitOps, and policy that runs in the pipeline.
+**Principal DevOps Engineer, Glasgow.** In my own time I build open examples of how I think a good Azure platform should work: Terraform foundations, Kubernetes, GitOps, and policy that runs in the pipeline.
 
 Azure Solutions Architect Expert · Azure Administrator Associate · [LinkedIn](https://www.linkedin.com/in/devopsderek/)
 
@@ -27,4 +27,4 @@ I mentor junior engineers at work, and share the hands-on courses I use so anyon
 - **Test the guardrails.** A policy without a failing test case is only a hope.
 - **Use AI agents with limits.** They can propose changes; people approve and release them.
 
-These are public reference projects and contain no employer or customer code. [How they fit together](./docs/architecture.md) · [Design decisions](./docs/decisions.md) · [Governance](./GOVERNANCE.md)
+These are personal projects, built in my own time, with no employer or customer code. [How they fit together](./docs/architecture.md) · [Design decisions](./docs/decisions.md) · [Governance](./GOVERNANCE.md)
