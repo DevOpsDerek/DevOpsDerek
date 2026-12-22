@@ -15,6 +15,7 @@ jobs:
   links:
     uses: DevOpsDerek/workflows/.github/workflows/markdown-link-check.yml@5e29125964c71003ceccef9c500bec4ec52b8be1
     with:
+      python-version: 3.13.18
       external-links: check
       exclude-links: https://www.linkedin.com/
     permissions:
