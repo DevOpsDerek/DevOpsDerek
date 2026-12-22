@@ -1,81 +1,30 @@
 # Derek Campbell
 
-Principal-level Azure platform product portfolio, with agentic engineering used as a governed accelerator for delivery quality and speed.
+**Principal DevOps Engineer, Glasgow.** In my own time I build open examples of how I think a good Azure platform should work: Terraform foundations, Kubernetes, GitOps, and policy that runs in the pipeline.
 
-## Portfolio summary
+Azure Solutions Architect Expert · Azure Administrator Associate · [LinkedIn](https://www.linkedin.com/in/devopsderek/)
 
-This profile presents an Azure-focused platform architecture where:
+## Start here
 
-- **Terraform + Azure Policy** establish governed cloud foundations.
-- **AKS** is the managed runtime target for workload delivery.
-- **kind** provides reproducible local Kubernetes validation.
-- **Helm + Argo CD** package and reconcile workloads via GitOps.
-- **Agent workflows** accelerate authoring and checks, with mandatory human review gates.
+| Project | What it shows |
+| --- | --- |
+| [agentic-devops](https://github.com/DevOpsDerek/agentic-devops) | A .NET API with a pipeline to Azure Container Apps: dev, test and prod, OIDC instead of stored cloud secrets, scanning, and an approval gate before production |
+| [azure-platform-terraform](https://github.com/DevOpsDerek/azure-platform-terraform) | An AKS and Azure Policy reference, with tests that prove invalid policy exemptions are rejected |
+| [agentic-platform-golden-paths](https://github.com/DevOpsDerek/agentic-platform-golden-paths) | A secure-by-default Helm chart, with Argo CD delivery and Kyverno admission policy |
+| [workflows](https://github.com/DevOpsDerek/workflows) | Reusable GitHub Actions, called by my other repositories at pinned commits |
 
-This repository documents architecture and operating model only. It does **not** claim a live production Azure deployment from this profile repository.
+Also: [golden-docker-images](https://github.com/DevOpsDerek/golden-docker-images) (scanned base images with SBOMs) and [kind-argocd-platform-lab](https://github.com/DevOpsDerek/kind-argocd-platform-lab) (a local GitOps lab).
 
-## Credentials
+## Teaching
 
-User-confirmed Azure credentials:
+I mentor junior engineers at work, and share the hands-on courses I use so anyone can learn from them. Each has ten lessons or exercises to work through:
 
-- Microsoft Certified: Azure Administrator Associate
-- Microsoft Certified: Azure Solutions Architect Expert
+[Bash](https://github.com/DevOpsDerek/bash-beginners) · [PowerShell](https://github.com/DevOpsDerek/powershell-beginners) · [Python](https://github.com/DevOpsDerek/Python_Scripts) · [Go](https://github.com/DevOpsDerek/go-beginners) · [Rust](https://github.com/DevOpsDerek/Rust_Lessons)
 
-## Documentation hub
+## How I work
 
-Start here: [/docs/index.md](./docs/index.md)
+- **Make the safe route the easy route.** Security defaults belong in the template, not in a review comment.
+- **Test the guardrails.** A policy without a failing test case is only a hope.
+- **Use AI agents with limits.** They can propose changes; people approve and release them.
 
-- [Architecture](./docs/architecture.md)
-- [Getting started](./docs/getting-started.md)
-- [Security](./docs/security.md)
-- [Operations](./docs/operations.md)
-- [Lifecycle and feedback measures](./docs/lifecycle.md)
-- [Architecture decisions](./docs/decisions.md)
-- [Repository links](./docs/repositories.md)
-
-## Governance
-
-This repository is public portfolio material and is governed by:
-
-- [/GOVERNANCE.md](./GOVERNANCE.md)
-- [/.github/CODEOWNERS](./.github/CODEOWNERS)
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/devopsderek/)
-
-## Repository governance
-
-This repository is part of a public portfolio and is governed by the standards in [/GOVERNANCE.md](./GOVERNANCE.md).
-
-## Repository purpose
-
-- Publish public portfolio materials only.
-- Keep examples generic, reusable, and safe to share publicly.
-- Exclude confidential, proprietary, employer-specific, customer, or credential-bearing content.
-
-## Governance evidence
-
-- Governance policy: [/GOVERNANCE.md](./GOVERNANCE.md)
-- Sensitive-path ownership: [/.github/CODEOWNERS](./.github/CODEOWNERS)
-- ADR template: [/docs/adr/0000-template.md](./docs/adr/0000-template.md)
-- Issue template: [/.github/ISSUE_TEMPLATE/work-item.yml](./.github/ISSUE_TEMPLATE/work-item.yml)
-- PR template: [/.github/pull_request_template.md](./.github/pull_request_template.md)
-
-### Adoption checklist for this repository
-
-- [x] Repository purpose is documented.
-- [x] Public-only and synthetic-data rules are documented.
-- [x] Default branch protection expectations are documented.
-- [x] Required review and status-check expectations are documented.
-- [x] Least-privilege GitHub Actions permissions are documented.
-- [x] Sensitive paths are covered by CODEOWNERS.
-- [x] Azure deployment remains disabled by default.
-- [x] Any future deployment workflow must require protected human approval.
-- [x] ADR, issue, and PR templates are defined and linked.
-- [x] Compact label conventions are defined in governance policy.
-- [x] Governance states that green checks do not replace human security/policy ownership.
-
-### Portfolio rollout standard
-
-Apply the same template files and label convention to every portfolio repository so work items, decisions, and pull requests stay reviewable with a consistent structure and starting label baseline across repositories.
+These are personal projects, built in my own time, with no employer or customer code. [How they fit together](./docs/architecture.md) · [Design decisions](./docs/decisions.md) · [Governance](./GOVERNANCE.md)
