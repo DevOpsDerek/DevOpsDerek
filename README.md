@@ -17,7 +17,7 @@ Also: [golden-docker-images](https://github.com/DevOpsDerek/golden-docker-images
 
 ## Teaching
 
-I write free, hands-on courses for people starting out in DevOps. Each has ten lessons or exercises to work through:
+I mentor junior engineers at work, and share the hands-on courses I use so anyone can learn from them. Each has ten lessons or exercises to work through:
 
 [Bash](https://github.com/DevOpsDerek/bash-beginners) · [PowerShell](https://github.com/DevOpsDerek/powershell-beginners) · [Python](https://github.com/DevOpsDerek/Python_Scripts) · [Go](https://github.com/DevOpsDerek/go-beginners) · [Rust](https://github.com/DevOpsDerek/Rust_Lessons)
 
