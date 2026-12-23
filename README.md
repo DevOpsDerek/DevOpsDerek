@@ -16,10 +16,10 @@ These projects fit together as one platform. Each works on its own too.
 
 | Project | The problem it solves |
 | --- | --- |
-| **[Platform golden path](https://github.com/DevOpsDerek/agentic-platform-golden-paths)** | Teams want to ship without becoming Kubernetes security experts. They write a few lines of settings and get security, scaling, alerts and a runbook |
+| **[Platform golden path](https://github.com/DevOpsDerek/platform-golden-paths)** | Teams want to ship without becoming Kubernetes security experts. They write a few lines of settings and get security, scaling, alerts and a runbook |
 | **[Local platform lab](https://github.com/DevOpsDerek/kind-argocd-platform-lab)** | You cannot trust a platform you have never seen fail. One command builds it with GitOps, and another breaks it |
 | **[Azure platform](https://github.com/DevOpsDerek/azure-platform-terraform)** | A new cluster is rarely secure by default. Terraform modules for AKS, Key Vault and policy, with tests that refuse unsafe settings |
-| **[Azure delivery platform](https://github.com/DevOpsDerek/agentic-devops)** | Pipelines often hold more access than anyone realises. This one stores no cloud passwords, and each environment can change only its own resources |
+| **[Azure delivery platform](https://github.com/DevOpsDerek/azure-delivery-platform)** | Pipelines often hold more access than anyone realises. This one stores no cloud passwords, and each environment can change only its own resources |
 | **[Golden images](https://github.com/DevOpsDerek/golden-docker-images)** | Base images go stale quietly. These are signed, run as a normal user, and stop building when a version loses support |
 | **[Shared workflows](https://github.com/DevOpsDerek/workflows)** | Copied pipelines drift apart. One tested set, used across these projects |
 
