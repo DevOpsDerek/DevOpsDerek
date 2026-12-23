@@ -28,16 +28,9 @@ Apply these defaults to the repository's default branch:
 
 ## Required checks
 
-This repository should treat every configured continuous-integration check as required before merge. While the repository is documentation-only today, any future validation workflow added for markdown, links, policy, or tests must be marked as a required status check in branch protection before it becomes part of the normal contribution flow.
+This repository should treat every configured continuous-integration check as required before merge. Today these are the Markdown, link, workflow and Helm example checks. Mark any new check as required in the branch rules when you add it.
 
 Passing checks are evidence, not ownership transfer. Repository owners and reviewers remain accountable for security, compliance, policy, and release-risk decisions even when all automated checks are green.
-
-The central automation validator and manually triggered documentation-upkeep
-proposal workflow are described in [Operations](./docs/operations.md). They do
-not provide Markdown/link or public-content-policy checks. Adoption does not
-enable branch protection: inventory found no classic protection or effective
-rules on `main`. An administrator must configure required checks and review
-controls; these policy expectations alone do not enforce them.
 
 ## GitHub Actions permissions
 
@@ -97,4 +90,3 @@ Use compact labels so planning views stay scannable. Apply and maintain labels i
 - Repository: `r:portfolio`, `r:platform`, `r:infra`
 - Priority: `p0`, `p1`, `p2`, `p3`
 - Dependency: `dep:blocking`, `dep:blocked`, `dep:none`
-- Agent readiness: `agent:ready`, `agent:needs-context`, `agent:needs-owner`
