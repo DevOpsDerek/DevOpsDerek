@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   links:
-    uses: DevOpsDerek/workflows/.github/workflows/markdown-link-check.yml@5e29125964c71003ceccef9c500bec4ec52b8be1
+    uses: DevOpsDerek/workflows/.github/workflows/markdown-link-check.yml@7066eb0d4f430f28f0fe161462e73f8fd36234a7 # v1.1.0
     with:
       python-version: 3.13.18
       external-links: check
